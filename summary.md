@@ -89,4 +89,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 29 · Machine-check the axial remainder arithmetic](cycle-29.md)<br>
   Lean accepted fourteen rational statements and rejected a smaller radial-moment cap on a test integral.
 
+- [Cycle 30 · Combine the reference pulse stress errors](cycle-30.md)<br>
+  Combined the inherited and approximation errors and bounded the reference stress ratio.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
