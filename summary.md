@@ -116,4 +116,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 38 · Keep the angular stress positive through both swirl corrections](cycle-38.md)<br>
   Found a floor of 99.8 percent of the decay rate through both edits and the gap in the reference model.
 
+- [Cycle 39 · Machine-check the angular stress floor arithmetic](cycle-39.md)<br>
+  Lean accepted thirteen exact fractions and sign checks and rejected the oversized correction’s false positive sign.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
