@@ -107,4 +107,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 35 · Trace the coupled schedule requirements](cycle-35.md)<br>
   Traced 18 coupled checks and identified the first open numerical fit for the candidate schedule.
 
+- [Cycle 36 · Fit the swirl corrections and preserve decay](cycle-36.md)<br>
+  Bounded the fit and decay budgets for the same reference schedule and rejected a smaller inverse cap.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
