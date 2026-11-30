@@ -66,4 +66,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 23 · Machine-check the amplitude arithmetic](cycle-23.md)<br>
   Lean accepted twelve rational statements and rejected the stronger slope floor on a test case.
 
+- [Cycle 24 · Bound the curvature of the end corrections](cycle-24.md)<br>
+  Bounded the curvature and its contribution to one stress approximation error under an explicit condition.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)

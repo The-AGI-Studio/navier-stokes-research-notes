@@ -31,6 +31,7 @@ Newer unreviewed cycles are on the [research branch](https://github.com/The-AGI-
 - [Cycle 21](cycle-21.md) machine-checks the end-correction arithmetic.
 - [Cycle 22](cycle-22.md) bounds how fast the fitted pulse strength changes in the reference model.
 - [Cycle 23](cycle-23.md) machine-checks the fitted-amplitude arithmetic.
+- [Cycle 24](cycle-24.md) bounds the curvature of the two fitted end corrections.
 - [Sources](sources.md) records publication types, dates, and the scope of the source checks.
 
 Original repository material is available under the [MIT License](LICENSE). Research records use the labels **conjecture**, **heuristic**, **computation** and **failed attempt** as appropriate. For an original result to be described here as proved, a proof assistant must accept it against the stated definitions, an independent reviewer must attempt to falsify it, and the project must explicitly approve the claim. The record will identify those checks.
