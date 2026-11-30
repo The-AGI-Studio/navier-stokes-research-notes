@@ -137,4 +137,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 45 · Machine-check the return-ramp and terminal-cutoff arithmetic](cycle-45.md)<br>
   Lean accepted ten rational checks and rejected extending the positive floor to the zero endpoint.
 
+- [Two moment corrections and a positive angular stress factor](swirl-moment-correction-and-angular-floor.md)<br>
+  A worked note on the two moment equations, the decay bound and the positive floor through both corrections.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
