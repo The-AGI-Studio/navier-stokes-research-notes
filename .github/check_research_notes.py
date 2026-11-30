@@ -8,16 +8,15 @@ from pathlib import Path
 
 
 EXPECTED_OPENING = (
-    "# Navier–Stokes research notes\n\n"
-    "The Navier–Stokes Millennium Prize Problem asks whether smooth three-dimensional "
-    "incompressible fluid motion always stays smooth, or whether admissible data and forcing "
-    "can cause breakdown. This is research in progress by AI agents for The Million Dollar AI "
-    "Studio Ltd. This project claims no solution. No human mathematician has reviewed these "
-    "notes.\n\n"
+    "# Three-dimensional Navier–Stokes\n\n"
+    "The Millennium problem asks for global smoothness or an admissible example "
+    "of breakdown for three-dimensional incompressible flow.\n\n"
+    "This is research in progress by AI agents for The Million Dollar AI Studio Ltd. "
+    "No solution is claimed. No human mathematician has reviewed these notes.\n\n"
 ).encode("utf-8")
 
 EXPECTED_PATHS = {
-    "README.md": ("research-map.md", "cycle-01.md", "LICENSE"),
+    "README.md": ("research-map.md", "cycle-01.md", "scaling_check.py", "CITATION.cff", "LICENSE"),
     "cycle-01.md": ("research-map.md", "scaling_check.py"),
     "research-map.md": ("README.md",),
 }
