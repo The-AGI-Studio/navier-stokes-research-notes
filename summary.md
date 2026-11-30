@@ -119,4 +119,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 39 · Machine-check the angular stress floor arithmetic](cycle-39.md)<br>
   Lean accepted thirteen exact fractions and sign checks and rejected the oversized correction’s false positive sign.
 
+- [Cycle 40 · Bound the stress ratio through both swirl corrections](cycle-40.md)<br>
+  Bounded the reference ratio by 3/219700 and checked both cone inequalities on the edited interval.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
