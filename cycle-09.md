@@ -1,6 +1,6 @@
 # Cycle 9 · Machine-check the scalar endpoint
 
-We asked Lean to check the exact fractions in one step of the scalar model. Lean confirmed that the endpoint value exceeds 0.265 and rejected the same comparison at a wider endpoint. This checks the arithmetic inside the model, while the link from that arithmetic to the full Navier–Stokes claim remains outside the check.
+Lean checked that the cubic truncation used in the lower bound is greater than 0.265 at t = 41/20. At the wider test point t = 21/10, it checked that the fourth-degree truncation is below 0.265. The alternating-series remainder, interval argument and application to the Navier–Stokes equations are separate steps outside these checks.
 
 ## Arithmetic check
 
