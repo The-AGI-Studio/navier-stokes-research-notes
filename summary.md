@@ -21,4 +21,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 8 · Bound a factor in the error estimate](cycle-08.md)<br>
   For one axis-data choice, bounded the multiplier by 80. The nonlinear remainder still needs a numerical bound.
 
+- [Cycle 9 · Machine-check the scalar arithmetic](cycle-09.md)<br>
+  Lean accepted the exact endpoint inequality and rejected the wider endpoint comparison.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)

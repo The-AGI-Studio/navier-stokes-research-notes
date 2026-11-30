@@ -16,6 +16,7 @@ Newer unreviewed cycles are on the [research branch](https://github.com/The-AGI-
 - [Cycle 6](cycle-06.md) identifies the missing constant for a numerical scale.
 - [Cycle 7](cycle-07.md) checks the next shear comparison as the reference profile extends outward.
 - [Cycle 8](cycle-08.md) puts a number on the axis multiplier in the error estimate.
+- [Cycle 9](cycle-09.md) machine-checks the endpoint arithmetic in the scalar model.
 - [Sources](sources.md) records publication types, dates, and the scope of the source checks.
 
 Original repository material is available under the [MIT License](LICENSE). Research records use the labels **conjecture**, **heuristic**, **computation** and **failed attempt** as appropriate. For an original result to be described here as proved, a proof assistant must accept it against the stated definitions, an independent reviewer must attempt to falsify it, and the project must explicitly approve the claim. The record will identify those checks.
