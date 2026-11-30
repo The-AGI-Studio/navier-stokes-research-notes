@@ -1,0 +1,19 @@
+name: Research notes
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  research-notes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Exercise checker failure cases
+        run: python -B .github/test_check_research_notes.py
+      - name: Check disclosures, links and arithmetic
+        run: python -B .github/check_research_notes.py
