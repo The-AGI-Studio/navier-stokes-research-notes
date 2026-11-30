@@ -77,4 +77,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 25 · Machine-check the end-curvature arithmetic](cycle-25.md)<br>
   Lean accepted thirteen rational statements and rejected a cap below the actual midpoint curvature.
 
+- [Cycle 26 · Bound the swirl approximation error](cycle-26.md)<br>
+  The swirl error is below the allowance used for Cycle 24 throughout the reference pulse.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
