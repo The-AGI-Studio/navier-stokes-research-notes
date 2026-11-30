@@ -1,6 +1,6 @@
 # Axial and angular stress near the terminal endpoint
 
-We tested whether the axial factor in the September reference model becomes small at least as fast as the angular factor as both approach zero. The axial-to-angular ratio falls at least as fast as the cube of the distance to the endpoint in logarithmic radius, and stays below $`10^{-31}`$ in magnitude on the last unit of the interval. The calculation concerns the reference power-law profile and identifies the estimate needed when that power law is replaced by a heat profile.
+We tested whether the ratio $`w=N_s/(E Q_s)`$ of the two integrated inviscid factors tends to zero near the endpoint in the September reference model. Its magnitude decreases at least as fast as the cube of the remaining logarithmic distance and stays below $`10^{-31}`$ on the last unit. The physical stress ratio also includes radial shear, and this reference-model calculation supplies a comparison to test separately for the heat profile.
 
 ## Compare the two factors on the same interval
 
