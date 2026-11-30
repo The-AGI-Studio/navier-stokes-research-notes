@@ -173,4 +173,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 57 · Rational checks for the heat-correction stress tests](notes/heat-correction-stress-arithmetic.md)<br>
   Lean checks the comparison constants and rejects the slope test at the moment-matching radius.
 
+- [Cycle 58 · Stress cone test at a specified reference radius](notes/reference-schedule-cone-test.md)<br>
+  At radius one trillion the first physical inequality fails at the patch entrance. The second passes at that point.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
