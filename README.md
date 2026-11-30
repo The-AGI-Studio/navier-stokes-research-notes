@@ -7,6 +7,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth three-dimension
 - [Problem statement and research map](research-map.md) gives all four Clay alternatives, the established results that constrain an attempt, and the scope of the recent verification work.
 - [Cycle 1](cycle-01.md) ranks three approaches, traces the missing certificate and records a reproducible exact-arithmetic check and its failure control.
 - [Cycle 2](cycle-02.md) rechecks the certificate and audits the September formalization against Clay's forcing requirements.
+- [Cycle 3](cycle-03.md) reproduces the September preprint's scalar bound in Appendix B.11 and tests where the same bound fails.
 - [Sources](sources.md) records publication types, dates, and the scope of the source checks.
 
 Original repository material is available under the [MIT License](LICENSE). Research records use the labels **conjecture**, **heuristic**, **computation** and **failed attempt** as appropriate. For an original result to be described here as proved, a proof assistant must accept it against the stated definitions, an independent reviewer must attempt to falsify it, and the project must explicitly approve the claim. The record will identify those checks.
