@@ -1,4 +1,4 @@
-"""Exercise the research checker through its CLI in disposable Git fixtures."""
+"""Test the checker CLI with copies of the tracked notes."""
 
 import subprocess
 import sys
@@ -8,81 +8,74 @@ from pathlib import Path
 from shutil import copyfile
 
 
-ROOT = Path(sys.argv.pop(1)).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
-DISCLOSURES = (
-    "research in progress by AI agents for The Million Dollar AI Studio Ltd.",
-    "This project claims no solution.",
-    "No human mathematician has reviewed these notes.",
-)
-OPENING = "This is " + " ".join(DISCLOSURES)
+ROOT = Path(__file__).resolve().parents[1]
+FILES = ("README.md", "research-map.md", "cycle-01.md", "LICENSE", "scaling_check.py",
+         ".github/check_research_notes.py")
 
 
 class ResearchCheckerTests(unittest.TestCase):
     def setUp(self):
         fixture = tempfile.TemporaryDirectory(prefix="research-notes-check-")
-        self.addCleanup(fixture.cleanup)
         self.root = Path(fixture.name).resolve()
         self.assertEqual(self.root.parent, Path(tempfile.gettempdir()).resolve())
-        self.assertTrue(self.root.name.startswith("research-notes-check-"))
+        self.addCleanup(fixture.cleanup)
         (self.root / ".github").mkdir()
-        copyfile(ROOT / ".github/check_research_notes.py", self.root / ".github/check_research_notes.py")
-        copyfile(ROOT / "scaling_check.py", self.root / "scaling_check.py")
-        (self.root / "notes.md").write_text("# Notes\n", encoding="utf-8")
-        (self.root / "notes(with-parens).md").write_text("# Notes\n", encoding="utf-8")
-        (self.root / "README.md").touch()
+        for name in FILES:
+            copyfile(ROOT / name, self.root / name)
         subprocess.run(["git", "init", "-q"], cwd=self.root, check=True)
         subprocess.run(["git", "add", "."], cwd=self.root, check=True)
 
-    def check_readme(self, readme):
-        (self.root / "README.md").write_text(readme, encoding="utf-8")
-        return subprocess.run(
+    def check(self, expected=None):
+        cli = subprocess.run(
             [sys.executable, "-B", ".github/check_research_notes.py"],
             cwd=self.root, capture_output=True, text=True, check=False,
         )
+        self.assertEqual(cli.returncode, int(expected is not None), cli.stdout + cli.stderr)
+        if expected:
+            self.assertIn(expected, cli.stderr)
+        else:
+            self.assertIn("6 listed path mentions and files", cli.stdout)
 
     def test_clean(self):
-        result = self.check_readme(
-            f"# Notes\n\n<!-- excerpt -->\n{OPENING}\n\n"
-            '<a href = notes.md>notes</a> <img src = "notes.md">\n\n'
-            '[notes](notes(with-parens).md) <!-- <a href="missing.md">hidden</a> -->\n'
-            '~~~html\n<img src=missing.md>\n~~~\n'
-        )
-        self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertIn("3 relative links", result.stdout)
+        self.check()
 
-    def test_hidden_disclosures(self):
-        wrappers = (
-            "<!-- {} -->",
-            "<span hidden>{}</span>",
-            '<span title="{}">visible title</span>',
-            "<details><summary>More</summary>{}</details>",
-            '[public](notes.md "{}")',
-            "\n[metadata]: notes.md \"{}\"\n",
-            "\n~~~text\n{}\n~~~\n",
+    def test_opening_bytes(self):
+        readme = self.root / "README.md"
+        original = readme.read_bytes()
+        phrase = b"This project claims no solution."
+        variants = (
+            original.replace(phrase, b"<!-- " + phrase + b" -->", 1),
+            original.replace(phrase, b"~~" + phrase + b"~~", 1),
+            original.replace(phrase, b"<del>" + phrase + b"</del>", 1),
+            original.replace(b"\n\nThe ", b"\n\n## The ", 1),
+            original.replace(b"\n\nThe ", b"\n\n    The ", 1),
+            b"<!-- banner -->\n" + original,
+            original.replace(b"notes.\n\n", b"notes. Extra text.\n\n", 1),
         )
-        for phrase in DISCLOSURES:
-            for pattern in wrappers:
-                with self.subTest(phrase=phrase, wrapper=pattern):
-                    opening = OPENING.replace(phrase, pattern.format(phrase))
-                    result = self.check_readme(f"# Notes\n\n{opening}\n\n[Notes](notes.md)\n")
-                    self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
-                    self.assertIn("README opening lacks disclosure: " + phrase, result.stderr)
+        for index, variant in enumerate(variants):
+            with self.subTest(variant=index):
+                self.assertNotEqual(original, variant)
+                readme.write_bytes(variant)
+                self.check("README opening differs from the expected bytes")
 
-    def test_broken_links(self):
-        variants = {
-            '<a href = "missing.md">quoted</a>': "missing.md",
-            '<A HREF = missing.md>unquoted</A>': "missing.md",
-            "<img src\n = 'missing&#46;md'>": "missing.md",
-            '<video poster = missing.md></video>': "missing.md",
-            '<source srcset = "notes.md 1x, missing.md 2x">': "missing.md",
-            "[broken](<missing file.md>)": "missing file.md",
-            "[broken](missing(with-parens).md)": "missing(with-parens).md",
-        }
-        for link, target in variants.items():
-            with self.subTest(link=link):
-                result = self.check_readme(f"# Notes\n\n{OPENING}\n\n{link}\n")
-                self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
-                self.assertIn(f"unresolved relative link {target}\n", result.stderr)
+    def test_missing_target_file(self):
+        (self.root / "LICENSE").unlink()
+        self.check("README.md: missing tracked target LICENSE")
+
+    def test_missing_path_mention(self):
+        page = self.root / "README.md"
+        page.write_bytes(page.read_bytes().replace(b"(LICENSE)", b"(OTHER)"))
+        self.check("README.md: missing mention of LICENSE")
+
+    def test_a_mention_alone_satisfies_the_path_check(self):
+        page = self.root / "README.md"
+        page.write_bytes(page.read_bytes().replace(b"[MIT License](LICENSE)", b"LICENSE"))
+        self.check()
+
+    def test_arithmetic_output_mutation(self):
+        script = self.root / "scaling_check.py"
+        script.write_bytes(script.read_bytes() + b"\nprint('extra output')\n")
+        self.check("scaling_check.py: output differs from reported numbers")
 
 
 if __name__ == "__main__":
