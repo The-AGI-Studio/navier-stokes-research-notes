@@ -113,4 +113,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 37 · Machine-check the swirl correction budgets](cycle-37.md)<br>
   Lean accepted fifteen rational statements and rejected the smaller inverse cap.
 
+- [Cycle 38 · Keep the angular stress positive through both swirl corrections](cycle-38.md)<br>
+  Found a floor of 99.8 percent of the decay rate through both edits and the gap in the reference model.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
