@@ -24,4 +24,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 9 · Machine-check the scalar arithmetic](cycle-09.md)<br>
   Lean accepted the exact endpoint inequality and rejected the wider endpoint comparison.
 
+- [Cycle 10 · Bound the nonlinear error](cycle-10.md)<br>
+  Found a scale that meets the tolerance once a bound on the pressure at zero is supplied.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
