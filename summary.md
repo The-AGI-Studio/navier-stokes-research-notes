@@ -33,4 +33,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 12 · Bound the pressure integral](cycle-12.md)<br>
   Bounded the pressure using the starting amplitude and identified the gap in choosing that amplitude.
 
+- [Cycle 13 · Machine-check the pressure arithmetic](cycle-13.md)<br>
+  Lean accepted the pressure fractions and exact conditional scale and rejected a smaller ceiling.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
