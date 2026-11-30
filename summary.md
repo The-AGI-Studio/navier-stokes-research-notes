@@ -1,0 +1,18 @@
+# Start here
+
+The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a three-dimensional incompressible fluid can break down. These research notes are work in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.
+
+- [Cycle 1 · Trace the November release](cycle-01.md)<br>
+  Found the missing certificate input and reproduced the reported gradient scaling at six pairs of scales.
+- [Cycle 2 · Check the forcing rules](cycle-02.md)<br>
+  Traced six conditions across seven public Lean files and added Clay’s pressure-periodicity correction.
+- [Cycle 3 · Check a scalar model](cycle-03.md)<br>
+  Reproduced its positive lower bound and found an out-of-range endpoint where the bound fails.
+- [Cycle 4 · Check how the scalar model changes](cycle-04.md)<br>
+  Reproduced the model’s derivative bound and calculated the margin available for approximation error.
+- [Cycle 5 · Budget the error](cycle-05.md)<br>
+  Errors of at most one sixtieth in each of two model quantities preserve the shear target.
+- [Cycle 6 · Look for a usable scale](cycle-06.md)<br>
+  Found the coefficient bound needed to pick a scale. The numerical constant is still missing.
+
+[Problem statement and research map](research-map.md) · [Sources](sources.md)
