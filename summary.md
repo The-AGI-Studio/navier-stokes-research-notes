@@ -125,4 +125,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 41 · Machine-check the corrected stress-ratio arithmetic](cycle-41.md)<br>
   Lean accepted twelve rational checks and rejected the claim that the oversized stress input passes.
 
+- [Cycle 42 · Keep both stress inequalities through the first exterior ramp and hold](cycle-42.md)<br>
+  Kept a positive angular floor and bounded the reference stress ratio by 3/439400 through the entire hold.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
