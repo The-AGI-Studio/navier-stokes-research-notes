@@ -48,4 +48,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 17 · Machine-check the intermediate decay arithmetic](cycle-17.md)<br>
   Lean accepted sixteen arithmetic statements and rejected the larger decay parameter.
 
+- [Cycle 18 · Bound the pulse approximation](cycle-18.md)<br>
+  Bounded the error of the two-term average and identified the fitted corrections still needed.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
