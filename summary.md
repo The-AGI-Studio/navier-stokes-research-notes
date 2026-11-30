@@ -95,4 +95,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 31 · Machine-check the stress-ratio arithmetic](cycle-31.md)<br>
   Lean accepted fourteen rational statements and rejected the smaller ceiling for a test coefficient.
 
+- [Cycle 32 · Map what remains](cycle-32.md)<br>
+  Mapped 31 cycles to the statements they support and ranked three obstacles to a complete argument.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
