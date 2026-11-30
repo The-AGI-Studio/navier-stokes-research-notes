@@ -4,14 +4,19 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 
 - [Cycle 1 · Trace the November release](cycle-01.md)<br>
   Found the missing certificate input and reproduced the reported gradient scaling at six pairs of scales.
+
 - [Cycle 2 · Check the forcing rules](cycle-02.md)<br>
   Traced six conditions across seven public Lean files and added Clay’s pressure-periodicity correction.
+
 - [Cycle 3 · Check a scalar model](cycle-03.md)<br>
   Reproduced its positive lower bound and found an out-of-range endpoint where the bound fails.
+
 - [Cycle 4 · Check how the scalar model changes](cycle-04.md)<br>
   Reproduced the model’s derivative bound and calculated the margin available for approximation error.
+
 - [Cycle 5 · Budget the error](cycle-05.md)<br>
   Errors of at most one sixtieth in each of two model quantities preserve the shear target.
+
 - [Cycle 6 · Look for a usable scale](cycle-06.md)<br>
   Found the coefficient bound needed to pick a scale. The numerical constant is still missing.
 
@@ -22,7 +27,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
   For one axis-data choice, bounded the multiplier by 80. The nonlinear remainder still needs a numerical bound.
 
 - [Cycle 9 · Machine-check the scalar arithmetic](cycle-09.md)<br>
-  Lean accepted the exact endpoint inequality and rejected the wider endpoint comparison.
+  Lean accepted the cubic comparison above 0.265 at the stated endpoint and rejected the reversed inequality.
 
 - [Cycle 10 · Bound the nonlinear error](cycle-10.md)<br>
   Found a scale that meets the tolerance once a bound on the pressure at zero is supplied.
@@ -49,25 +54,25 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
   Lean accepted sixteen arithmetic statements and rejected the larger decay parameter.
 
 - [Cycle 18 · Bound the pulse approximation](cycle-18.md)<br>
-  Bounded the error of the two-term average and identified the fitted corrections still needed.
+  Bounded the error of the two-term average by 64 times the squared scale and the pulse curvature.
 
 - [Cycle 19 · Machine-check the pulse error arithmetic](cycle-19.md)<br>
   Lean accepted eleven arithmetic statements and rejected the smaller bound on a quadratic.
 
 - [Cycle 20 · Bound the pulse-end corrections](cycle-20.md)<br>
-  Bounded the two fitted corrections and identified the remaining amplitude derivative.
+  Bounded both fitted corrections by the same exponentially small envelope. Their rate still depended on the fitted pulse strength.
 
 - [Cycle 21 · Machine-check the end-correction arithmetic](cycle-21.md)<br>
   Lean accepted eleven rational statements and rejected the smaller inverse bound.
 
 - [Cycle 22 · Bound the fitted amplitude derivative](cycle-22.md)<br>
-  Found an explicit slope floor of 0.35 and bounded how quickly the pulse strength changes.
+  Found a slope floor of 0.35 and bounded how quickly the fitted pulse strength changes.
 
 - [Cycle 23 · Machine-check the amplitude arithmetic](cycle-23.md)<br>
   Lean accepted twelve rational statements and rejected the stronger slope floor on a test case.
 
 - [Cycle 24 · Bound the curvature of the end corrections](cycle-24.md)<br>
-  Bounded the curvature and its contribution to one stress approximation error under an explicit condition.
+  Bounded the curvature of each correction by 4,400,000. Its effect on one stress error also has a bound if the swirl estimate holds.
 
 - [Cycle 25 · Machine-check the end-curvature arithmetic](cycle-25.md)<br>
   Lean accepted thirteen rational statements and rejected a cap below the actual midpoint curvature.
