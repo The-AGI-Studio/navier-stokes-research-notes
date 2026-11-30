@@ -24,6 +24,7 @@ Newer unreviewed cycles are on the [research branch](https://github.com/The-AGI-
 - [Cycle 14](cycle-14.md) gives a numerical parameter for the model's axial reduction.
 - [Cycle 15](cycle-15.md) machine-checks the arithmetic of the axial reduction.
 - [Cycle 16](cycle-16.md) gives an explicit decay parameter for the intermediate model stage.
+- [Cycle 17](cycle-17.md) machine-checks the intermediate decay arithmetic.
 - [Sources](sources.md) records publication types, dates, and the scope of the source checks.
 
 Original repository material is available under the [MIT License](LICENSE). Research records use the labels **conjecture**, **heuristic**, **computation** and **failed attempt** as appropriate. For an original result to be described here as proved, a proof assistant must accept it against the stated definitions, an independent reviewer must attempt to falsify it, and the project must explicitly approve the claim. The record will identify those checks.

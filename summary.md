@@ -45,4 +45,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 16 · Choose the intermediate decay rate](cycle-16.md)<br>
   Picked a decay parameter that puts the weighted ratio below one quarter in the model.
 
+- [Cycle 17 · Machine-check the intermediate decay arithmetic](cycle-17.md)<br>
+  Lean accepted sixteen arithmetic statements and rejected the larger decay parameter.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
