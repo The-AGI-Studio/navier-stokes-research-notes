@@ -158,4 +158,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 52 · A sixth-power bound for the terminal stress ratio](notes/terminal-stress-sixth-power.md)<br>
   At an illustrative radius, the bound at remaining distance one quarter is about one eighth of the cubic ceiling.
 
+- [Cycle 53 · Rational checks for the sixth-power stress bound](notes/terminal-stress-sixth-power-arithmetic.md)<br>
+  Lean checks the coefficient and rejects the cubic-only comparison at distance one quarter.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
