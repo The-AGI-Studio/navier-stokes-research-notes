@@ -9,7 +9,7 @@ from shutil import copyfile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("README.md", "research-map.md", "cycle-01.md", "LICENSE", "scaling_check.py",
+FILES = ("README.md", "research-map.md", "cycle-01.md", "LICENSE", "scaling_check.py", "CITATION.cff",
          ".github/check_research_notes.py")
 
 
@@ -34,7 +34,7 @@ class ResearchCheckerTests(unittest.TestCase):
         if expected:
             self.assertIn(expected, cli.stderr)
         else:
-            self.assertIn("6 listed path mentions and files", cli.stdout)
+            self.assertIn("8 listed path mentions and files", cli.stdout)
 
     def test_clean(self):
         self.check()
@@ -42,7 +42,7 @@ class ResearchCheckerTests(unittest.TestCase):
     def test_opening_bytes(self):
         readme = self.root / "README.md"
         original = readme.read_bytes()
-        phrase = b"This project claims no solution."
+        phrase = b"No solution is claimed."
         variants = (
             original.replace(phrase, b"<!-- " + phrase + b" -->", 1),
             original.replace(phrase, b"~~" + phrase + b"~~", 1),
@@ -61,6 +61,10 @@ class ResearchCheckerTests(unittest.TestCase):
     def test_missing_target_file(self):
         (self.root / "LICENSE").unlink()
         self.check("README.md: missing tracked target LICENSE")
+
+    def test_missing_citation_file(self):
+        (self.root / "CITATION.cff").unlink()
+        self.check("README.md: missing tracked target CITATION.cff")
 
     def test_missing_path_mention(self):
         page = self.root / "README.md"

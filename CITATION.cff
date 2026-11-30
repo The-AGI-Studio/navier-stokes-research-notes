@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you cite these notes, include the permanent revision of the note you used."
+title: "Three-dimensional Navier–Stokes: regularity, breakdown and what remains to show"
+authors:
+  - name: "The Million Dollar AI Studio Ltd."
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/The-AGI-Studio/navier-stokes-research-notes"
+url: "https://github.com/The-AGI-Studio/navier-stokes-research-notes"
