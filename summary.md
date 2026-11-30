@@ -54,4 +54,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 19 · Machine-check the pulse error arithmetic](cycle-19.md)<br>
   Lean accepted eleven arithmetic statements and rejected the smaller bound on a quadratic.
 
+- [Cycle 20 · Bound the pulse-end corrections](cycle-20.md)<br>
+  Bounded the two fitted corrections and identified the remaining amplitude derivative.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
