@@ -27,4 +27,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 10 · Bound the nonlinear error](cycle-10.md)<br>
   Found a scale that meets the tolerance once a bound on the pressure at zero is supplied.
 
+- [Cycle 11 · Machine-check the axis multiplier](cycle-11.md)<br>
+  Lean accepted 80 and 3,200 and rejected the derivative-weight check at the wider radius.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
