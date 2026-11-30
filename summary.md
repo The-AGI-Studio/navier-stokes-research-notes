@@ -98,4 +98,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 32 · Map what remains](cycle-32.md)<br>
   Mapped 31 cycles to the statements they support and ranked three obstacles to a complete argument.
 
+- [Cycle 33 · Carry the shear error into the pulse tests](cycle-33.md)<br>
+  Combined the shear and ratio errors in writing and found positive margins for both reference pulse tests.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
