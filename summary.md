@@ -143,4 +143,10 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 47 · Axial and angular stress near the terminal endpoint](cycle-47.md)<br>
   In the reference model, power-law cancellation makes the stress ratio vanish at least cubically; removing the pressure term breaks the cancellation.
 
+- [Cycle 48 · Find the Navier–Stokes notes by mathematical topic](notes/README.md)<br>
+  Groups the existing pages by topic and gives a separate front-page reading route for review.
+
+- [Cycle 49 · Angular and axial stress in the terminal heat profile](notes/heat-profile-terminal-stress.md)<br>
+  Obtains an angular floor of one half after removing the taper and bounds the stress ratio below 10⁻³¹ in the model.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
