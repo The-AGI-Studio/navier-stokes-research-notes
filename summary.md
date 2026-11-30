@@ -83,4 +83,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 27 · Machine-check the swirl margin arithmetic](cycle-27.md)<br>
   Lean accepted twelve rational statements and rejected the smaller swirl error cap on a test equation.
 
+- [Cycle 28 · Bound the axial approximation error](cycle-28.md)<br>
+  Bounded the errors from the local flow, the accumulated radial moment and pressure for the reference pulse.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
