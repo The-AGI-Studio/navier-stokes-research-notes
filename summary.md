@@ -110,4 +110,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 36 · Fit the swirl corrections and preserve decay](cycle-36.md)<br>
   Bounded the fit and decay budgets for the same reference schedule and rejected a smaller inverse cap.
 
+- [Cycle 37 · Machine-check the swirl correction budgets](cycle-37.md)<br>
+  Lean accepted fifteen rational statements and rejected the smaller inverse cap.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
