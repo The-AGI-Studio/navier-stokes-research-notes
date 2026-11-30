@@ -179,4 +179,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 59 · Inputs from the September preprint](notes/september-preprint-inputs.md)<br>
   The preprint’s formulas, estimates and claims are tied to the calculations that use them.
 
+- [Cycle 60 · A sufficient physical radius on the two swirl supports](notes/swirl-support-physical-cone.md)<br>
+  Both physical comparisons survive the heat correction at the sufficient radius. A tenfold reduction fails the error allowance.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)

@@ -80,6 +80,7 @@ These notes work through the September preprint’s terminal heat-profile estima
 | [Rational checks for the heat-correction stress tests](heat-correction-stress-arithmetic.md) | Checks the rational derivative and margin budgets and rejects the smaller radius. | The analytic inequalities and the baseline profile conditions. |
 | [Stress cone test at a specified reference radius](reference-schedule-cone-test.md) | Gives stage-by-stage swirl and angular floors and tests both physical inequalities at the patch entrance. | A joint cone certificate at a larger radius or a bound for a full solution. |
 | [Inputs from the September preprint](september-preprint-inputs.md) | Locates the September preprint inputs and traces which calculations use each one. | Independent verification of the preprint’s arguments or the full time-dependent construction. |
+| [A sufficient physical radius on the two swirl supports](swirl-support-physical-cone.md) | Gives a common radius for both physical stress comparisons on the supports and their gap after the heat correction. | The physical margins outside this interval or the construction of an exact solution. |
 
 ## What remains
 
