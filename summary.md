@@ -39,4 +39,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 14 · Bound the axial transition](cycle-14.md)<br>
   Bounded the model taper and picked a parameter that certifies the two local comparisons.
 
+- [Cycle 15 · Machine-check the axial transition](cycle-15.md)<br>
+  Lean accepted eleven arithmetic statements and rejected the smaller taper parameter.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
