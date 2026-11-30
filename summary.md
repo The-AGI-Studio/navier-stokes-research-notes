@@ -140,4 +140,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Two moment corrections and a positive angular stress factor](swirl-moment-correction-and-angular-floor.md)<br>
   A worked note on the two moment equations, the decay bound and the positive floor through both corrections.
 
+- [Cycle 47 · Axial and angular stress near the terminal endpoint](cycle-47.md)<br>
+  In the reference model, power-law cancellation makes the stress ratio vanish at least cubically; removing the pressure term breaks the cancellation.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
