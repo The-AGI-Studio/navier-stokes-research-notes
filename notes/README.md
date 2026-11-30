@@ -75,6 +75,7 @@ These notes work through the September preprint’s terminal heat-profile estima
 | [A sixth-power bound for the terminal stress ratio](terminal-stress-sixth-power.md) | Uses the angular boundary term to give a coefficient for the sixth-power bound on the last unit. | A joint schedule and the comparison with a full solution. |
 | [Rational checks for the sixth-power stress bound](terminal-stress-sixth-power-arithmetic.md) | Checks the rational factors and rejects a cubic-only value above the sixth-power ceiling. | The stress identities, matching assumptions and endpoint analysis. |
 | [Three moment corrections for the terminal heat profile](heat-profile-three-moment-matching.md) | Gives a uniform inverse bound and a radius sufficient for three exact moment equations. | The preceding joint schedule and the stress margins after the corrections. |
+| [Rational checks for the three heat-profile corrections](heat-profile-three-moment-arithmetic.md) | Checks the determinant floor, inverse cap and matching budget, including the half-radius control. | The matrix and heat estimates, smooth matching and the stress margins. |
 
 ## What remains
 

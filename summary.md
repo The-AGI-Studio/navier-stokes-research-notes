@@ -164,4 +164,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 54 · Three moment corrections for the terminal heat profile](notes/heat-profile-three-moment-matching.md)<br>
   In the model, a patch start at 1,244,160,000 meets the matching budget. Half that radius fails the sufficient test.
 
+- [Cycle 55 · Rational checks for the three heat-profile corrections](notes/heat-profile-three-moment-arithmetic.md)<br>
+  Lean checks the arithmetic behind the sufficient radius and rejects the half-radius comparison.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
