@@ -176,4 +176,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 58 · Stress cone test at a specified reference radius](notes/reference-schedule-cone-test.md)<br>
   At radius one trillion the first physical inequality fails at the patch entrance. The second passes at that point.
 
+- [Cycle 59 · Inputs from the September preprint](notes/september-preprint-inputs.md)<br>
+  The preprint’s formulas, estimates and claims are tied to the calculations that use them.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)

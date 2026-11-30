@@ -79,6 +79,7 @@ These notes work through the September preprint’s terminal heat-profile estima
 | [Derivative and stress bounds for the heat correction](heat-correction-derivatives-and-stress.md) | Bounds coefficient derivatives and gives explicit slope and stress tests through the heat switch. | The numerical baseline floors and margins for one joint schedule. |
 | [Rational checks for the heat-correction stress tests](heat-correction-stress-arithmetic.md) | Checks the rational derivative and margin budgets and rejects the smaller radius. | The analytic inequalities and the baseline profile conditions. |
 | [Stress cone test at a specified reference radius](reference-schedule-cone-test.md) | Gives stage-by-stage swirl and angular floors and tests both physical inequalities at the patch entrance. | A joint cone certificate at a larger radius or a bound for a full solution. |
+| [Inputs from the September preprint](september-preprint-inputs.md) | Locates the September preprint inputs and traces which calculations use each one. | Independent verification of the preprint’s arguments or the full time-dependent construction. |
 
 ## What remains
 
