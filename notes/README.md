@@ -81,6 +81,7 @@ These notes work through the September preprint’s terminal heat-profile estima
 | [Stress cone test at a specified reference radius](reference-schedule-cone-test.md) | Gives stage-by-stage swirl and angular floors and tests both physical inequalities at the patch entrance. | A joint cone certificate at a larger radius or a bound for a full solution. |
 | [Inputs from the September preprint](september-preprint-inputs.md) | Locates the September preprint inputs and traces which calculations use each one. | Independent verification of the preprint’s arguments or the full time-dependent construction. |
 | [A sufficient physical radius on the two swirl supports](swirl-support-physical-cone.md) | Gives a common radius for both physical stress comparisons on the supports and their gap after the heat correction. | The physical margins outside this interval or the construction of an exact solution. |
+| [From a leading profile to a local Navier–Stokes field](local-navier-stokes-residual.md) | Identifies the all-orders residual estimate and locates the published criticism of its mean correction. | Independent verification of the local-field construction or the later comparison with a global solution. |
 
 ## What remains
 

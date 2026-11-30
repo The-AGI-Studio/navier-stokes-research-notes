@@ -182,4 +182,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 60 · A sufficient physical radius on the two swirl supports](notes/swirl-support-physical-cone.md)<br>
   Both physical comparisons survive the heat correction at the sufficient radius. A tenfold reduction fails the error allowance.
 
+- [Cycle 61 · From a leading profile to a local Navier–Stokes field](notes/local-navier-stokes-residual.md)<br>
+  The first bridge requires a residual that decays to every order. The published criticism pinpoints a difference of one derivative between the text and the cited Lean estimate.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
