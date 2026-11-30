@@ -1,6 +1,6 @@
 # Cycle 30 · Combine the reference pulse stress errors
 
-We tested how closely a simpler formula tracks the stress ratio in the September reference pulse. After including the two errors carried in from before the pulse, the formula stays within one two-millionth of the reference value. This bounds a ratio in the model, while a comparison with a full fluid solution still needs further work.
+We tested how closely a simpler formula tracks the stress ratio in the September reference pulse. After including the two errors carried in from before the pulse, the absolute difference between the formula and the reference ratio is less than one two-millionth throughout the pulse. This bounds a ratio in the model, while a comparison with a full fluid solution still needs further work.
 
 ## Bound both terms carried in at pulse entry
 
