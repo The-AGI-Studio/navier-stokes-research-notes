@@ -30,4 +30,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 11 · Machine-check the axis multiplier](cycle-11.md)<br>
   Lean accepted 80 and 3,200 and rejected the derivative-weight check at the wider radius.
 
+- [Cycle 12 · Bound the pressure integral](cycle-12.md)<br>
+  Bounded the pressure using the starting amplitude and identified the gap in choosing that amplitude.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
