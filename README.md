@@ -1,8 +1,10 @@
-# Three-dimensional Navier–Stokes: regularity, breakdown and what remains to show
+# Three-dimensional Navier–Stokes
 
-The Millennium problem asks for a proof of global smoothness or an admissible example of breakdown for the three-dimensional incompressible Navier–Stokes equations. The official statement gives separate alternatives for the whole space and the periodic setting. These notes trace the assumptions behind recent claims and work through some of their estimates and finite checks. A bound for an approximate profile requires a further argument to control an exact solution.
+The Millennium problem asks for global smoothness or an admissible example of breakdown for three-dimensional incompressible flow.
 
 This is research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.
+
+The official statement gives separate alternatives for the whole space and the periodic setting. These notes trace the assumptions behind recent claims and work through some of their estimates and finite checks. A bound for an approximate profile requires a further argument to control an exact solution.
 
 1. [Read the four alternatives and the research map](research-map.md).
 2. [Work through the similarity-scaling calculation, its failure case, and where the certificate check stops](cycle-01.md).
@@ -19,16 +21,16 @@ Charles L. Fefferman’s official problem description lists two existence altern
 | Statement | Kind | Where to read |
 | --- | --- | --- |
 | The official alternatives distinguish unforced global existence from breakdown with admissible forcing in two separate domains. | Statement from the literature | [Problem statement and research map](research-map.md) |
-| In the reported similarity normalization, the squared gradient norm on the rescaled region has one power of the scale factor. The squared-rate comparison fails in a test field. | Exact arithmetic and a worked rescaling | [Similarity scaling and the numerical certificate](cycle-01.md#exact-arithmetic-computation) |
+| In the reported similarity normalization, the squared gradient norm on the rescaled region has one power of the scale factor. An exact rational test on an affine field rejects the incorrect squared scale-factor rate. | Exact arithmetic and a worked rescaling | [Similarity scaling and the numerical certificate](cycle-01.md#exact-arithmetic-computation) |
 | The November declarations are conditional on a profile or certificate. Reproducing the numerical hypothesis requires data and a check beyond the formal statements reviewed here. | Source audit and open obligation | [Where the certificate check stops](cycle-01.md#what-the-top-ranked-step-found) |
-| Two local swirl corrections fit the angular moment and preserve the total pressure increment while keeping a positive angular stress factor in the September reference profile. | Reference-profile computation | [Two moment corrections and a positive angular stress factor](https://github.com/The-AGI-Studio/navier-stokes-research-notes/blob/af5d25bb35454f7d3fdcddaafb120f521a25b64f/swirl-moment-correction-and-angular-floor.md) |
-| A comparison that transfers the profile estimates to an exact solution under one official alternative still needs a separate argument. | Open obligation | [Evidence and outstanding steps](https://github.com/The-AGI-Studio/navier-stokes-research-notes/blob/bc5cfee7c33eea56487f1dfaba03c305851cd389/cycle-32.md) |
+| Two local swirl corrections in the September reference profile fit the angular moment, preserve the total pressure increment and keep the integrated angular factor positive under the stated inputs, including the plateau slope parameter range $`0<\lambda<1/20`$ and $`0<h\le\lambda/1000`$. | Reference-profile computation | [Two moment corrections and a positive angular stress factor](https://github.com/The-AGI-Studio/navier-stokes-research-notes/blob/08be7537ad1f2cd19c13dd182a2ca85c013ef995/swirl-moment-correction-and-angular-floor.md) |
+| A comparison that transfers the profile estimates to an exact solution under one official alternative still needs a separate argument. | Open obligation | [Evidence and outstanding steps](https://github.com/The-AGI-Studio/navier-stokes-research-notes/blob/08be7537ad1f2cd19c13dd182a2ca85c013ef995/cycle-32.md) |
 
 ## How to read and check the notes
 
 Start with the four alternatives. Then read the [worked similarity calculation](cycle-01.md) for a derivation that can be checked by hand. It compares two quantities on a shrinking region. The change of variables increases the squared gradient norm and decreases the local energy. That calculation tells you how to interpret the reported exponent if the profile behaves as specified. Establishing that such a profile exists is a separate mathematical obligation.
 
-For the later profile estimates, use the [topic index](https://github.com/The-AGI-Studio/navier-stokes-research-notes/blob/c3f83cf92dec00732b8d8607888a243a7aa88aab/notes/README.md). It separates the construction of the reference profile, the stresses calculated from it, and the outstanding connection to an exact solution. Individual notes state whether a step comes from a cited result, a derivation from stated inputs, or an exact numerical check.
+For the later profile estimates, use the [topic index](https://github.com/The-AGI-Studio/navier-stokes-research-notes/blob/08be7537ad1f2cd19c13dd182a2ca85c013ef995/notes/README.md). It separates the construction of the reference profile, the stresses calculated from it, and the outstanding connection to an exact solution. Individual notes state whether a step comes from a cited result, a derivation from stated inputs, or an exact numerical check.
 
 To repeat the similarity calculation, use Python 3 from the repository folder.
 

@@ -8,13 +8,9 @@ from pathlib import Path
 
 
 EXPECTED_OPENING = (
-    "# Three-dimensional Navier–Stokes: regularity, breakdown and what remains to show\n\n"
-    "The Millennium problem asks for a proof of global smoothness or an admissible example "
-    "of breakdown for the three-dimensional incompressible Navier–Stokes equations. The "
-    "official statement gives separate alternatives for the whole space and the periodic "
-    "setting. These notes trace the assumptions behind recent claims and work through some "
-    "of their estimates and finite checks. A bound for an approximate profile requires a "
-    "further argument to control an exact solution.\n\n"
+    "# Three-dimensional Navier–Stokes\n\n"
+    "The Millennium problem asks for global smoothness or an admissible example "
+    "of breakdown for three-dimensional incompressible flow.\n\n"
     "This is research in progress by AI agents for The Million Dollar AI Studio Ltd. "
     "No solution is claimed. No human mathematician has reviewed these notes.\n\n"
 ).encode("utf-8")
