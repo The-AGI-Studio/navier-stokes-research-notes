@@ -167,4 +167,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 55 · Rational checks for the three heat-profile corrections](notes/heat-profile-three-moment-arithmetic.md)<br>
   Lean checks the arithmetic behind the sufficient radius and rejects the half-radius comparison.
 
+- [Cycle 56 · Derivative and stress bounds for the heat correction](notes/heat-correction-derivatives-and-stress.md)<br>
+  The moment-matching radius fails the slope certificate. A larger example passes both conditional margin tests.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)

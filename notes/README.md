@@ -76,6 +76,7 @@ These notes work through the September preprint’s terminal heat-profile estima
 | [Rational checks for the sixth-power stress bound](terminal-stress-sixth-power-arithmetic.md) | Checks the rational factors and rejects a cubic-only value above the sixth-power ceiling. | The stress identities, matching assumptions and endpoint analysis. |
 | [Three moment corrections for the terminal heat profile](heat-profile-three-moment-matching.md) | Gives a uniform inverse bound and a radius sufficient for three exact moment equations. | The preceding joint schedule and the stress margins after the corrections. |
 | [Rational checks for the three heat-profile corrections](heat-profile-three-moment-arithmetic.md) | Checks the determinant floor, inverse cap and matching budget, including the half-radius control. | The matrix and heat estimates, smooth matching and the stress margins. |
+| [Derivative and stress bounds for the heat correction](heat-correction-derivatives-and-stress.md) | Bounds coefficient derivatives and gives explicit slope and stress tests through the heat switch. | The numerical baseline floors and margins for one joint schedule. |
 
 ## What remains
 
