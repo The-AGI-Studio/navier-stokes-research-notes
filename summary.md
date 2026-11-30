@@ -155,4 +155,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 51 · Rational checks for the heat-profile shear estimate](notes/heat-profile-shear-arithmetic.md)<br>
   Lean checks the exact shear and stress constants and rejects the quarter-margin certificate at radius eight.
 
+- [Cycle 52 · A sixth-power bound for the terminal stress ratio](notes/terminal-stress-sixth-power.md)<br>
+  At an illustrative radius, the bound at remaining distance one quarter is about one eighth of the cubic ceiling.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
