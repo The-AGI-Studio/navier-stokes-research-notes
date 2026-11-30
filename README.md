@@ -14,6 +14,7 @@ Newer unreviewed cycles are on the [research branch](https://github.com/The-AGI-
 - [Cycle 4](cycle-04.md) reproduces the scalar derivative bound in Proposition B.3 and measures the margin available for nonlinear error.
 - [Cycle 5](cycle-05.md) computes a sufficient profile and derivative error tolerance for the nonlinear azimuthal transfer.
 - [Cycle 6](cycle-06.md) identifies the missing constant for a numerical scale.
+- [Cycle 7](cycle-07.md) checks the next shear comparison as the reference profile extends outward.
 - [Sources](sources.md) records publication types, dates, and the scope of the source checks.
 
 Original repository material is available under the [MIT License](LICENSE). Research records use the labels **conjecture**, **heuristic**, **computation** and **failed attempt** as appropriate. For an original result to be described here as proved, a proof assistant must accept it against the stated definitions, an independent reviewer must attempt to falsify it, and the project must explicitly approve the claim. The record will identify those checks.

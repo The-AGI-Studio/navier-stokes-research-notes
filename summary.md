@@ -15,4 +15,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 6 · Look for a usable scale](cycle-06.md)<br>
   Found the coefficient bound needed to pick a scale. The numerical constant is still missing.
 
+- [Cycle 7 · Carry the shear bound outwards](cycle-07.md)<br>
+  Reproduced how the model preserves its shear target, given a starting value and a minimum source strength.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
