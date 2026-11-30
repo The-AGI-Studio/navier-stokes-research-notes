@@ -4,6 +4,8 @@ The notes work through selected calculations for three-dimensional incompressibl
 
 Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solution is claimed. No human mathematician has reviewed these notes.
 
+These notes work through the September preprint’s terminal heat-profile estimate and give a numerical ceiling for the stress ratio under the stated matching and amplitude assumptions. [Terminal heat-profile estimate](heat-profile-terminal-stress.md)
+
 ## The official alternatives and the evidence
 
 | Page | What it shows | What remains outside it |
@@ -67,7 +69,7 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [The return ramp and terminal cutoff](../cycle-44.md) | Gives an angular floor of h/200 through two units of the terminal interval. | A positive constant floor all the way to the zero endpoint. |
 | [Arithmetic of the terminal cutoff](../cycle-45.md) | Checks the return-ramp and taper constants and rejects a positive floor at zero. | The analytic taper comparison and the heat profile. |
 | [Cancellation at the reference terminal endpoint](../cycle-47.md) | Uses equal kernel masses to bound the stress ratio by a cubic in the remaining logarithmic distance. | The corresponding comparison for the heat profile. |
-| [Angular and axial stress in the terminal heat profile](heat-profile-terminal-stress.md) | Gives an angular floor of one half after normalization and a ratio below 10⁻³¹ in the heat-profile model. | Exact moment restoration at one joint schedule, the shear test and the passage to a full solution. |
+| [Angular and axial stress in the terminal heat profile](heat-profile-terminal-stress.md) | Makes the September preprint’s stress comparison explicit on the last unit of the terminal interval, with a normalized angular floor of one half and a stress-ratio magnitude below 10⁻³¹. | Exact moment restoration at one joint schedule, the shear test and the passage to a full solution. |
 | [An explicit shear bound for the terminal heat profile](heat-profile-shear-and-cone.md) | Gives a heat-slope cap at rescaled radius 16 and checks both stress inequalities on the final unit. | One explicit joint schedule and the passage to an exact solution. |
 | [Rational checks for the heat-profile shear estimate](heat-profile-shear-arithmetic.md) | Checks the heat cap, shear margin and cone constants, including the failed radius-eight certificate. | The analytic heat estimates and stress identities. |
 

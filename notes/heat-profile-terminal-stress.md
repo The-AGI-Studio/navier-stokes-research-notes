@@ -1,6 +1,6 @@
 # Angular and axial stress in the terminal heat profile
 
-We compared the two stresses near the outer edge of the September heat-profile model. After removing the taper that makes both stresses vanish, the angular term retains a coefficient of at least one half in the normalization below, and the axial-to-angular ratio is below $`10^{-31}`$ in magnitude. This calculation is conditional on exact moment matching in the model and leaves the passage to a Navier–Stokes solution open.
+OpenAI’s 8 September 2026 preprint states a proof of positivity of the angular stress on the terminal interval it analyzes and bounds the stress ratio near the endpoint by a constant times the sixth power of the remaining logarithmic distance. On the last unit of the interval, we use the preprint’s stress formulas to give an explicit one-half floor for the normalized angular coefficient and a $`10^{-31}`$ ceiling for the magnitude of the stress ratio. This calculation is conditional on exact moment matching in the model and leaves the passage to a Navier–Stokes solution open. [Proposition A.10 and (A.48)–(A.50)](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf#page=142)
 
 ## Hypotheses
 
