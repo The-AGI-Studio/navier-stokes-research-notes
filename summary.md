@@ -134,4 +134,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 44 · Carry both stress inequalities through the return ramp](cycle-44.md)<br>
   Kept a floor of h/200 through the two-unit cutoff in the terminal interval, and located its failure at the zero endpoint.
 
+- [Cycle 45 · Machine-check the return-ramp and terminal-cutoff arithmetic](cycle-45.md)<br>
+  Lean accepted ten rational checks and rejected extending the positive floor to the zero endpoint.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
