@@ -60,4 +60,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 21 · Machine-check the end-correction arithmetic](cycle-21.md)<br>
   Lean accepted eleven rational statements and rejected the smaller inverse bound.
 
+- [Cycle 22 · Bound the fitted amplitude derivative](cycle-22.md)<br>
+  Found an explicit slope floor of 0.35 and bounded how quickly the pulse strength changes.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
