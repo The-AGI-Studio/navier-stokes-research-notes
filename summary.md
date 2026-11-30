@@ -149,4 +149,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 49 · Angular and axial stress in the terminal heat profile](notes/heat-profile-terminal-stress.md)<br>
   Obtains an angular floor of one half after removing the taper and bounds the stress ratio below 10⁻³¹ in the model.
 
+- [Cycle 50 · An explicit shear bound for the terminal heat profile](notes/heat-profile-shear-and-cone.md)<br>
+  At rescaled radius 16 the heat slope stays below one seventh per unit h and both stress bounds hold in the model.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
