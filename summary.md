@@ -104,4 +104,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 34 · Machine-check both pulse margins](cycle-34.md)<br>
   Lean accepted fourteen rational statements and rejected both false passes for the scalar stress tests.
 
+- [Cycle 35 · Trace the coupled schedule requirements](cycle-35.md)<br>
+  Traced 18 coupled checks and identified the first open numerical fit for the candidate schedule.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
