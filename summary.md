@@ -101,4 +101,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 33 · Carry the shear error into the pulse tests](cycle-33.md)<br>
   Combined the shear and ratio errors in writing and found positive margins for both reference pulse tests.
 
+- [Cycle 34 · Machine-check both pulse margins](cycle-34.md)<br>
+  Lean accepted fourteen rational statements and rejected both false passes for the scalar stress tests.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
