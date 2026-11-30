@@ -92,4 +92,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 30 · Combine the reference pulse stress errors](cycle-30.md)<br>
   Combined the inherited and approximation errors and bounded the reference stress ratio.
 
+- [Cycle 31 · Machine-check the stress-ratio arithmetic](cycle-31.md)<br>
+  Lean accepted fourteen rational statements and rejected the smaller ceiling for a test coefficient.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
