@@ -18,4 +18,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 7 · Carry the shear bound outwards](cycle-07.md)<br>
   Reproduced how the model preserves its shear target, given a starting value and a minimum source strength.
 
+- [Cycle 8 · Bound a factor in the error estimate](cycle-08.md)<br>
+  For one axis-data choice, bounded the multiplier by 80. The nonlinear remainder still needs a numerical bound.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
