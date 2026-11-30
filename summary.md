@@ -36,4 +36,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 13 · Machine-check the pressure arithmetic](cycle-13.md)<br>
   Lean accepted the pressure fractions and exact conditional scale and rejected a smaller ceiling.
 
+- [Cycle 14 · Bound the axial transition](cycle-14.md)<br>
+  Bounded the model taper and picked a parameter that certifies the two local comparisons.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)
