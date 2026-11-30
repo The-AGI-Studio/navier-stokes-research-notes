@@ -27,7 +27,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
   For one axis-data choice, bounded the multiplier by 80. The nonlinear remainder still needs a numerical bound.
 
 - [Cycle 9 · Machine-check the scalar arithmetic](cycle-09.md)<br>
-  Lean accepted the cubic comparison above 0.265 at the stated endpoint and rejected the reversed inequality.
+  Lean accepted that the cubic at 41/20 is above 0.265. It also checked that the quartic at the wider endpoint 21/10 is below 0.265 and rejected the claim that it is above 0.265.
 
 - [Cycle 10 · Bound the nonlinear error](cycle-10.md)<br>
   Found a scale that meets the tolerance once a bound on the pressure at zero is supplied.

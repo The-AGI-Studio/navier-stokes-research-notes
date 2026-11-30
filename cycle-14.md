@@ -31,7 +31,7 @@ During the long stage, the later unedited square at the axis satisfies $`c(v)^2\
 ```math
 \frac{|N_s|}{E^2}\le (248+17y+50/E^2)|\eta|\le250(1+y)|\eta|.
 ```
-[Preprint, (A.23) and (A.26)](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf#page=134)
+[Preprint, (A.23)](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf#page=133) · [Preprint, (A.26)](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf#page=135)
 
 ## Numerical choice and scope
 
