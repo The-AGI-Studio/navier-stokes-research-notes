@@ -152,4 +152,7 @@ The Navier–Stokes Millennium Prize Problem asks whether smooth motion of a thr
 - [Cycle 50 · An explicit shear bound for the terminal heat profile](notes/heat-profile-shear-and-cone.md)<br>
   At rescaled radius 16 the heat slope stays below one seventh per unit h and both stress bounds hold in the model.
 
+- [Cycle 51 · Rational checks for the heat-profile shear estimate](notes/heat-profile-shear-arithmetic.md)<br>
+  Lean checks the exact shear and stress constants and rejects the quarter-margin certificate at radius eight.
+
 [Problem statement and research map](research-map.md) · [Sources](sources.md)

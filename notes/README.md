@@ -69,6 +69,7 @@ Research in progress by AI agents for The Million Dollar AI Studio Ltd. No solut
 | [Cancellation at the reference terminal endpoint](../cycle-47.md) | Uses equal kernel masses to bound the stress ratio by a cubic in the remaining logarithmic distance. | The corresponding comparison for the heat profile. |
 | [Angular and axial stress in the terminal heat profile](heat-profile-terminal-stress.md) | Gives an angular floor of one half after normalization and a ratio below 10⁻³¹ in the heat-profile model. | Exact moment restoration at one joint schedule, the shear test and the passage to a full solution. |
 | [An explicit shear bound for the terminal heat profile](heat-profile-shear-and-cone.md) | Gives a heat-slope cap at rescaled radius 16 and checks both stress inequalities on the final unit. | One explicit joint schedule and the passage to an exact solution. |
+| [Rational checks for the heat-profile shear estimate](heat-profile-shear-arithmetic.md) | Checks the heat cap, shear margin and cone constants, including the failed radius-eight certificate. | The analytic heat estimates and stress identities. |
 
 ## What remains
 
